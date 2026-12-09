@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="cl.duoc.ecostock.controller.MainController"
+            prefWidth="1000" prefHeight="600" stylesheets="@estilos.css" styleClass="raiz">
+
+    <top>
+        <VBox spacing="10">
+            <padding><Insets top="16" right="16" bottom="8" left="16"/></padding>
+            <Label text="EcoStock — Rescate de alimentos" styleClass="titulo"/>
+            <HBox spacing="8">
+                <TextField fx:id="txtBuscar" promptText="Buscar por código, local o RUT..." HBox.hgrow="ALWAYS"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tabla">
+            <BorderPane.margin><Insets right="16" left="16"/></BorderPane.margin>
+            <columns>
+                <TableColumn fx:id="colCodigo" text="Código" prefWidth="90"/>
+                <TableColumn fx:id="colTipo" text="Tipo" prefWidth="140"/>
+                <TableColumn fx:id="colNombre" text="Producto" prefWidth="180"/>
+                <TableColumn fx:id="colLocal" text="Local" prefWidth="170"/>
+                <TableColumn fx:id="colCantidad" text="Unidades" prefWidth="80"/>
+                <TableColumn fx:id="colEstado" text="Estado" prefWidth="130"/>
+                <TableColumn fx:id="colPrecio" text="Precio final" prefWidth="110"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <VBox spacing="10">
+            <padding><Insets top="10" right="16" bottom="16" left="16"/></padding>
+            <HBox spacing="8">
+                <Button text="Registrar" onAction="#onRegistrar" styleClass="boton-principal"/>
+                <Button text="Editar" onAction="#onEditar"/>
+                <Button text="Avanzar estado" onAction="#onAvanzarEstado"/>
+                <Button text="Eliminar" onAction="#onEliminar" styleClass="boton-peligro"/>
+            </HBox>
+            <Label fx:id="lblResumen" styleClass="resumen"/>
+            <Label fx:id="lblMensaje" maxWidth="Infinity" styleClass="mensaje"/>
+        </VBox>
+    </bottom>
+</BorderPane>

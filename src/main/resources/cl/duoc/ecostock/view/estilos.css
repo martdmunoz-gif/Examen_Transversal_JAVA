@@ -1,0 +1,74 @@
+/* Hoja de estilos de EcoStock: tonos verdes asociados al rescate de alimentos. */
+
+.raiz {
+    -fx-background-color: #f4f8f1;
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-size: 13px;
+}
+
+.titulo {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2e6b2f;
+}
+
+.subtitulo {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2e6b2f;
+}
+
+.button {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #9cc29a;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+}
+
+.boton-principal {
+    -fx-background-color: #3d8b3d;
+    -fx-text-fill: white;
+    -fx-border-color: #2e6b2f;
+}
+
+.boton-peligro {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #a12b2b;
+    -fx-border-color: #d99a9a;
+}
+
+.table-view .column-header {
+    -fx-background-color: #dcebd6;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #9cc29a;
+}
+
+.resumen {
+    -fx-text-fill: #2e6b2f;
+    -fx-font-weight: bold;
+}
+
+.mensaje {
+    -fx-padding: 8 10 8 10;
+}
+
+.mensaje-exito {
+    -fx-background-color: #eef5ec;
+    -fx-border-color: #a9cfa1;
+    -fx-text-fill: #1e4620;
+}
+
+.mensaje-info {
+    -fx-background-color: #eef3f8;
+    -fx-border-color: #a8c1d9;
+    -fx-text-fill: #1f3a56;
+}
+
+.mensaje-error {
+    -fx-background-color: #fbeeee;
+    -fx-border-color: #e0a3a3;
+    -fx-text-fill: #8a1f1f;
+}
