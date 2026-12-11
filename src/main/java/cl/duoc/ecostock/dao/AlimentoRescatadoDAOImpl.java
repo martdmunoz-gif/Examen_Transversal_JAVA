@@ -12,7 +12,6 @@ import java.util.List;
 
 /**
  * Implementación de AlimentoRescatadoDAO con MySQL.
- * Los dos tipos se guardan en la misma tabla (alimento_rescatado).
  */
 public class AlimentoRescatadoDAOImpl implements AlimentoRescatadoDAO {
 
