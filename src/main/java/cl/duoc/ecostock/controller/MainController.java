@@ -26,8 +26,7 @@ import java.util.Locale;
 import java.util.Optional;
 
 /**
- * Controlador de la vista principal: tabla, búsqueda y botones.
- * Solo habla con el Repository; no contiene SQL ni datos de conexión.
+ * Controlador de la vista principal
  */
 public class MainController {
 
