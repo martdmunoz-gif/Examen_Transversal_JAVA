@@ -16,7 +16,7 @@ import javafx.scene.control.TextField;
 import javafx.stage.Stage;
 
 /**
- * Controlador de la vista secundaria: registra un lote nuevo o edita uno existente.
+Vista secundaria: registra o edita uno existente.
  */
 public class FormularioController {
 
