@@ -1,21 +1,5 @@
 package cl.duoc.ecostock.model;
 
-/*
- * Diferencias entre Java (orientado a objetos) y Python (IE 1.1.1 y 1.1.2):
- *
- * 1. Tipado: Java es de tipado estático; cada variable declara su tipo
- *    (int cantidad, String nombre) y no puede cambiarlo. En Python el tipo
- *    se decide al ejecutar y una variable puede pasar de número a texto.
- * 2. Declaración de variables: en Java toda variable se declara con su tipo
- *    antes de usarse; en Python basta con asignarle un valor.
- * 3. Ciclo de ejecución: Java se compila primero (javac) y luego se ejecuta;
- *    Python se interpreta línea por línea mientras corre.
- *
- * Gracias al tipado estático, si escribo cantidad = "diez" el compilador
- * marca el error ANTES de ejecutar el programa. En Python ese error
- * recién aparecería cuando el programa llega a esa línea.
- */
-
 /**
  * Lote de alimento rescatado (C1). Es abstracta: no existe un "alimento"
  * genérico, solo PlatoPreparado o ProductoEnvasado.
