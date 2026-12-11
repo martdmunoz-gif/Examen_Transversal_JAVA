@@ -4,10 +4,6 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
 
-/**
- * Reúne los datos de conexión a la base de datos y entrega conexiones.
- * Ninguna otra clase debe contener estos datos.
- */
 public class ConexionBD {
 
     private static final String DRIVER = "com.mysql.cj.jdbc.Driver";
